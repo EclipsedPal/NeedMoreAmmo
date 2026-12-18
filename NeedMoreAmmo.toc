@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: NeedMoreAmmo
+## Notes: Minimap and world map pins for the NPCs that sell arrows or bullets.
+## Author: EclipsedPal
+## Version: 1.5.2
+## IconTexture: Interface\AddOns\NeedMoreAmmo\Logo.tga
+## Dependencies: TomTom
+## SavedVariables: NeedMoreAmmoDB
+## X-Curse-Project-ID: 1875013
+
+KnownVendors.lua
+NeedMoreAmmo.lua

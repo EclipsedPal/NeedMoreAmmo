@@ -1,0 +1,8 @@
+package-as: NeedMoreAmmo
+
+required-dependencies:
+  - tomtom
+
+ignore:
+  - README.md
+  - .github
