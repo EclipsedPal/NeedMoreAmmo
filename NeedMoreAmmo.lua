@@ -372,7 +372,7 @@ local function Slider(parent, minV, maxV, onChange)
     s:SetThumbTexture("Interface\\Buttons\\UI-SliderBar-Button-Horizontal")
     s:SetMinMaxValues(minV, maxV)
     s:SetValueStep(1)
-    if s.SetObeyStepDistance then s:SetObeyStepDistance(true) end
+    if s.SetObeyStepOnDrag then s:SetObeyStepOnDrag(true) end
     local lo = Label(s, minV, "GameFontHighlightSmall"); lo:SetPoint("TOPLEFT", s, "BOTTOMLEFT", 2, 3)
     local hi = Label(s, maxV, "GameFontHighlightSmall"); hi:SetPoint("TOPRIGHT", s, "BOTTOMRIGHT", -2, 3)
     s:SetScript("OnValueChanged", function(self, v)
